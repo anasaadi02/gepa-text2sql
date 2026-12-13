@@ -1,0 +1,19 @@
+{
+  "test": [
+    "california_schools",
+    "financial",
+    "formula_1"
+  ],
+  "val": [
+    "student_club",
+    "thrombosis_prediction"
+  ],
+  "train": [
+    "card_games",
+    "codebase_community",
+    "debit_card_specializing",
+    "european_football_2",
+    "superhero",
+    "toxicology"
+  ]
+}

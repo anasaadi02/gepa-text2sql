@@ -1,0 +1,6 @@
+data/
+gold.pkl
+__pycache__/
+.env
+.mcp.json
+results/*.tmp

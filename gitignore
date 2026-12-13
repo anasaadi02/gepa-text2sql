@@ -1,0 +1,4 @@
+data/
+gold.pkl
+__pycache__/
+.env
